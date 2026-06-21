@@ -1,0 +1,21 @@
+body{
+    font-family: Arial;
+    margin:40px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    width:300px;
+    gap:10px;
+}
+
+input,
+select,
+button{
+    padding:10px;
+}
+
+a{
+    margin-right:10px;
+}

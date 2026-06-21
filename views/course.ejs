@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Courses</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<h1>All Courses</h1>
+
+<form action="/search">
+
+<input
+type="text"
+name="CourseName"
+placeholder="Search Course">
+
+<button>Search</button>
+
+</form>
+
+<a href="/insertdata">Add New Course</a>
+
+<hr>
+
+<% allcourse.forEach(course=>{ %>
+
+<div>
+
+<h2><%= course.CourseName %></h2>
+
+<p>Trainer: <%= course.TrainerName %></p>
+
+<p>Duration: <%= course.Duration %></p>
+
+<p>Fees: ₹<%= course.Fees %></p>
+
+<p>Mode: <%= course.Mode %></p>
+
+<a href="/edit/<%= course._id %>">
+Edit
+</a>
+
+<a href="/delete/<%= course._id %>">
+Delete
+</a>
+
+</div>
+
+<hr>
+
+<% }) %>
+
+</body>
+</html>

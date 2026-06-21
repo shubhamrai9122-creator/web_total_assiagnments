@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Course</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<h1>Add Course</h1>
+
+<form action="/createdata" method="POST">
+
+<input
+type="text"
+name="CourseName"
+placeholder="Course Name"
+required>
+
+<input
+type="text"
+name="TrainerName"
+placeholder="Trainer Name"
+required>
+
+<input
+type="text"
+name="Duration"
+placeholder="Duration"
+required>
+
+<input
+type="number"
+name="Fees"
+placeholder="Fees"
+required>
+
+<select name="Mode">
+<option>Online</option>
+<option>Offline</option>
+</select>
+
+<button>Add Course</button>
+
+</form>
+
+</body>
+</html>

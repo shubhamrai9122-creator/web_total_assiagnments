@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Edit Course</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<h1>Edit Course</h1>
+
+<form action="/update/<%= data._id %>" method="POST">
+
+<input
+type="text"
+name="CourseName"
+value="<%= data.CourseName %>">
+
+<input
+type="text"
+name="TrainerName"
+value="<%= data.TrainerName %>">
+
+<input
+type="text"
+name="Duration"
+value="<%= data.Duration %>">
+
+<input
+type="number"
+name="Fees"
+value="<%= data.Fees %>">
+
+<select name="Mode">
+
+<option
+value="Online"
+<%= data.Mode==="Online" ? "selected" : "" %>>
+Online
+</option>
+
+<option
+value="Offline"
+<%= data.Mode==="Offline" ? "selected" : "" %>>
+Offline
+</option>
+
+</select>
+
+<button>
+Update Course
+</button>
+
+</form>
+
+</body>
+</html>
