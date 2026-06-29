@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>edit data</h1>
+    <form action="/update/<%=editdata._id%>" method="post">
+         <input type="text" name="bookname" id="c1" value="<%=editdata.bookname %>" >
+       
+          <input type="text" name="author" id="c2" value="<%=editdata.author %>">
+       
+          <input type="text" name="category" id="c3" value="<%=editdata.category%>">
+       
+          <input type="number" name="price" id="c4" value="<%= editdata. price%>">
+        
+          <input type="number" name="quantity" id="c5" value="<%= editdata.quantity%>">
+        <button type="submit">submit</button>
+    </form>
+</body>
+</html>

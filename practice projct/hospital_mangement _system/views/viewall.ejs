@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>viewall</title>
+</head>
+<body>
+    <h1>VIEW ENTIRE RECORD</h1>
+    <a href="/" class="home">back to homepage</a>
+    <div class="container">
+        <% viewall.forEach(element => {%>
+            <div class="card">
+              <p>patientname:<%= element.patientname%></p>
+              <p>age:<%= element.age%></p>
+              <p>diseases:<%= element.diseases%></p>
+              <p>doctorname:<%= element.doctorname%></p>
+              <p>fees:<%= element.fees%></p>
+             <div class="actions">
+              <a href="/edit/<%= element._id %>" class="edit">editdata</a>
+              <a href="/delete/<%= element._id %>" class="delete">deletedata</a>
+             </div>
+            </div>
+             
+       <% });%>
+   </div>
+</body>
+</html>

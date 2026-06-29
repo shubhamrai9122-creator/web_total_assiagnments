@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="/"> back to home</a>
+    <div>
+        <% data.forEach(element => {%>
+            <div class="card">
+                <p>Book Name:<%= element.bookname %></p>
+                 <p>Author:<%= element.author %></p>
+                  <p>Category:<%= element.category %></p>
+                   <p>Price:<%= element.price %></p>
+                    <p>Quantity:<%= element.quantity%></p>
+         
+            <div class="card">
+                 <a href="/edit/<%=element._id%>" >editpage</a>
+                  <a href="/delete/<%=element._id%>" >deletepage</a>
+            </div>
+               </div>
+       <% })%>
+    </div>
+</body>
+</html>

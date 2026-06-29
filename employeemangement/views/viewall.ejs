@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="/">back to home</a>
+    <div>
+        <% alldata.forEach(element => {%>
+            <div class="card">
+               <p>employeename:<%=element.employeename%></p>
+               <p>email:<%=element.email%></p>
+               <p>department:<%=element.department%></p>
+               <p>salary:<%=element.salary%></p>
+               <p>experience:<%=element.experience%></p>
+            </div>
+            <div>
+                <a href="/edit/<%=element._id%>">editdata</a>
+                 <a href="/delete/<%=element._id%>">deletedata</a>
+            </div>
+       <% })%>
+    </div>
+</body>
+</html>

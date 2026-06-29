@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/edit/<%= editdata._id%>" method="post">
+      <input type="text" placeholder="employeename" name="employeename" value="<%= editdata.employeename%>">
+      <input type="text" placeholder="email" name="email" value="<%= editdata.email%>">
+      <input type="text" placeholder="department" name="department" value="<%= editdata.department%>">
+      <input type="number" placeholder="salary" name="salary" value="<%= editdata.salary%>">
+      <input type="number" placeholder="experience" name="experience" value="<%= editdata.experience%>">
+    </form>
+</body>
+</html>

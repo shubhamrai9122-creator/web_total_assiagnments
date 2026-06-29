@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>editedpage</title>
+</head>
+<body>
+    <h1>EDIT YOUR PAGE HERE</h1>
+    <form action="/update/<%=editdata._id%>" method="post">
+     <input type="text" name="patientname" placeholder="patientname" value="<%= editdata.patientname %>">
+      <input type="number" name="age" placeholder="age" value="<%= editdata.age%>">
+       <input type="text" name="diseases" placeholder="diseases" value="<%= editdata.diseases %>">
+         <input type="text" name="doctorname" placeholder="doctorname" value="<%= editdata.doctorname %>">
+           <input type="number" name="fees" placeholder="fess" value="<%= editdata.patientname %>">
+    </form>
+</body>
+</html>

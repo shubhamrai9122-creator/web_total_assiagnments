@@ -1,0 +1,12 @@
+const express=require("express");
+const controller=require("../controller/controller.js");
+const route=express.Router();
+route.get("/",controller.home);
+route.get("/delete/:id",controller.delete);
+route.get("/edit/:id",controller.edit);
+route.get("/viewall",controller.viewall);
+route.get("/add",controller.insertpage);
+route.post("/add",controller.add);
+route.get("/search",controller.search);
+route.post("/edit/:id",controller.update);
+module.exports=route;
